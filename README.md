@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1693-daily-leads-and-partners) |
 | [1873-calculate-special-bonus](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1873-calculate-special-bonus) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Divide and Conquer
 |  |
 | ------- |
