@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1084-sales-analysis-iii](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1084-sales-analysis-iii) |
 | [1158-market-analysis-i](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1158-market-analysis-i) |
 | [1164-product-price-at-a-given-date](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1164-product-price-at-a-given-date) |
+| [1179-reformat-department-table](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1179-reformat-department-table) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1280-students-and-examinations](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1280-students-and-examinations) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1327-list-the-products-ordered-in-a-period) |
