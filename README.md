@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0607-sales-person) |
 | [0626-exchange-seats](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0626-exchange-seats) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1068-product-sales-analysis-i](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1068-product-sales-analysis-i) |
 | [1084-sales-analysis-iii](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1084-sales-analysis-iii) |
 | [1158-market-analysis-i](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1158-market-analysis-i) |
 | [1164-product-price-at-a-given-date](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1164-product-price-at-a-given-date) |
