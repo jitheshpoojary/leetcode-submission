@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3665-twisted-mirror-path-count) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Bit Manipulation
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0013-roman-to-integer) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1015-smallest-integer-divisible-by-k) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3842-toggle-light-bulbs) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -164,11 +166,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0018-4sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
