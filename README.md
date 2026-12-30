@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0067-add-binary) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2409-count-days-spent-together) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1254-number-of-closed-islands](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1254-number-of-closed-islands) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0013-roman-to-integer) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1015-smallest-integer-divisible-by-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3842-toggle-light-bulbs) |
 ## Pigeonhole Principle
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
