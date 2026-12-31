@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0067-add-binary) |
 | [0319-bulb-switcher](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0319-bulb-switcher) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -218,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0319-bulb-switcher) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
