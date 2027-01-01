@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0278-first-bad-version) |
 ## Sliding Window
 |  |
 | ------- |
@@ -223,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0050-powx-n) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
