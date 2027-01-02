@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0013-roman-to-integer) |
 | [0032-longest-valid-parentheses](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0067-add-binary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/jitheshpoojary/leetcode-submission/tree/master/0013-roman-to-integer) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jitheshpoojary/leetcode-submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jitheshpoojary/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/jitheshpoojary/leetcode-submission/tree/master/3842-toggle-light-bulbs) |
